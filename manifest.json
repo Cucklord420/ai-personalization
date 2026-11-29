@@ -39,8 +39,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 4600,
-      "sha256": "6bfeaad0d2e71f2347c9dbd625fecc9396d45a6a46cdd7acddd0e1eae8d35ab3"
+      "bytes": 4892,
+      "sha256": "603d019f57da4fbdb775205dd9d66849b60ffd445d06864a9681903da0e390d9"
     },
     {
       "path": "CLAUDE.md",
@@ -179,8 +179,8 @@
     },
     {
       "path": "PROMPT.md",
-      "bytes": 983,
-      "sha256": "2f129f4180b11e4431db9ec30f9f54c50340b004b64221e699c1fdc895a681c1"
+      "bytes": 2170,
+      "sha256": "5b3608fdf5cf9ad60c8386f1dd459a83e607d81a2be197f823d9528fc1c10f03"
     },
     {
       "path": "README.md",
