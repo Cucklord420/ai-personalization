@@ -8,10 +8,12 @@ Copy this into a new conversation or a supported instruction field:
 
 A link does not give an assistant web access or make it read a file. Use one of these explicit paths:
 
-1. **Full import:** paste this setup prompt, then paste the complete contents of `START_HERE.md`. Include the whole file when the destination's context limit allows it. If it is cut off, treat the import as incomplete.
+1. **Full import:** paste this setup prompt, then paste the complete contents of `START_HERE.md`. Include the whole file when the destination's context limit allows it. If it does not fit in one message, split only at complete Markdown headings, label the ordered parts `1/N`, `2/N`, and so on, and ask the assistant to wait until all parts arrive. Before applying it, have the assistant confirm the declared part count and last heading received. If any part or the ending is missing, treat the import as incomplete. File bytes do not predict a platform's token limit.
 2. **Compact import:** when the full file does not fit, paste `exports/custom-instructions.txt`, then add the relevant topic files from `context/` using `llms.txt` to select them. This is intentionally partial; the compact export does not include every record, source, confidence value or provenance note. Include `COVERAGE.md` or the relevant modules when those details matter.
 3. Ask the assistant to state which pasted files and sections it actually received, and to identify any truncation or omitted modules. A claim that it “loaded the link” is not evidence if it could not browse.
-4. Treat pasted text as a snapshot. Re-copy changed files when you need newer information; a pasted profile does not synchronize or persist itself. Local agents can read the same files from a provided checkout when it is available.
+4. Treat pasted text as a snapshot. Before reusing a cached copy, compare its profile version and review date with the current `START_HERE.md` header when reachable. If freshness cannot be checked, say that the copy may be stale. Re-copy changed files when you need newer information; pasted content does not synchronize or persist itself. Local agents can read the same files from a provided checkout when it is available.
+
+For partial imports, follow the loading and conflict rules in `START_HERE.md`: apply the current request and explicit corrections, use relevant scoped records, consult `CONFLICTS.md`, `UNKNOWNS.md` and `COVERAGE.md` when needed, and state when context is missing instead of guessing.
 
 [Direct one-file import](https://raw.githubusercontent.com/Cucklord420/ai-personalization/main/START_HERE.md) · [Compact instructions](exports/custom-instructions.txt) · [Agent import](exports/agent-instructions.md)
 

@@ -2,7 +2,7 @@
 
 ## 11-29-2026 — Offline profile import path
 
-Added full-paste and compact-topic fallback instructions for destinations that cannot read links. Clarified that compact instructions are partial, pasted content is a snapshot, and actual cross-assistant loads remain unverified under Issue #9.
+Added full-paste and compact-topic fallback instructions, safe chunking and cached-version checks, and a read-only compatibility matrix. The current raw-URL check returned an excerpt only; adoption and persistence remain unverified under Issue #9.
 
 ## 11-22-2026 — v1.0.3, motion blur off in games
 

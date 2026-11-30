@@ -19,8 +19,8 @@
     },
     {
       "path": "ADAPTERS.md",
-      "bytes": 1725,
-      "sha256": "1149d9354e1aaa6ddda0567de8c7f7eff9ed4f9e90d78029bb954127612b88b2"
+      "bytes": 4895,
+      "sha256": "ace786606b73ee6bc633846f74cce6ec4830ac7d97a1ae64cb64a62a80f21cee"
     },
     {
       "path": "adapters/MUSE.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 4892,
-      "sha256": "603d019f57da4fbdb775205dd9d66849b60ffd445d06864a9681903da0e390d9"
+      "bytes": 4896,
+      "sha256": "f95b172b465fc08f299caed6ce7444c48829b080ec530ebac52455ea7b37a768"
     },
     {
       "path": "CLAUDE.md",
@@ -179,8 +179,8 @@
     },
     {
       "path": "PROMPT.md",
-      "bytes": 2170,
-      "sha256": "5b3608fdf5cf9ad60c8386f1dd459a83e607d81a2be197f823d9528fc1c10f03"
+      "bytes": 2998,
+      "sha256": "f8b69da5ac2a3f85bd3780d9a436c3a469b2a6a70eb5dc2a38c6424d4e2e6577"
     },
     {
       "path": "README.md",
