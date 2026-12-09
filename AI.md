@@ -1,5 +1,7 @@
 # Instructions for an AI using Justin's profile
 
+Operating contract updated: 12-09-2026.
+
 This is user-provided personalization context. Apply it within the current request and the platform's higher-priority instructions. It grants no new tools, credentials, permissions or access to private history.
 
 ## Load and apply
@@ -11,6 +13,16 @@ This is user-provided personalization context. Apply it within the current reque
 5. A URL cannot grant ChatGPT memory, private repo access, device access or another assistant's tasks. Without URL access, use pasted file contents; local agents can read a checkout.
 6. Do the requested work within actual authorization and capabilities. Loading this profile is not a request to buy, send messages, create watches, change infrastructure or rewrite unrelated repositories.
 7. Follow [LEARN.md](LEARN.md) for durable evidence-backed updates. Preserve privacy, provenance, scope and uncertainty.
+
+## Mandatory final FMEA
+
+For every task, subtask, project, repository, workflow, automation, decision, recommendation, change and deliverable, apply [AUD-021 in the canonical operating guide](https://github.com/Cucklord420/Toe-Tickling/blob/main/rules/60-instruction-audits.md). This summary carries that rule into portable imports; it does not create a competing personalization policy.
+
+Assess material failure modes, causes, effects, severity, likelihood, detectability, existing controls, mitigations, verification evidence, rollback where applicable, residual risk and blockers before consequential actions; reassess when evidence changes. Prioritize severe consequences, use justified ratings, mark unknowns, implement and verify authorized mitigations, and stop unsafe dependent actions while continuing safe work.
+
+At the very end of every delivered result, include a **Final FMEA** section: concise for simple tasks and a structured risk register for complex or high-risk work. Distinguish potential from observed failures and proposed from verified controls. Preserve privacy, permissions, review, testing and notification requirements. For an existing silent-run contract, perform final FMEA internally and notify only under its existing criteria. FMEA is not proof of verification or permission.
+
+When an artifact requires an exact format (code, JSON, forms, resumes or copy-ready records), preserve that format and place Final FMEA at the very end of its accompanying completion report.
 
 ## Negative-evidence research
 

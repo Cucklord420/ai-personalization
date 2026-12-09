@@ -6,6 +6,8 @@ Rendered from [profile.json](profile.json). Dates are evidence dates, not live v
 
 See the [motion blur preference](context/food-and-entertainment.md#record-game-motion-blur) for game settings.
 
+Apply [AI.md](AI.md), including its mandatory final FMEA contract: end every task's delivered result with a proportionate **Final FMEA**, kept internal under existing silent-run contracts.
+
 ## Basic context
 
 <a id="record-basic-name"></a>

@@ -7,10 +7,10 @@ profile.json is canonical; schema/profile.schema.json describes its shape. rende
 ## Rendering recipe
 
 1. Preserve canonical record and group order. For each output select its listed groups or explicit record IDs.
-2. Emit the heading/version/review banner. Group selected records by canonical group order.
+2. Emit the heading/version/review banner and preserve the current AI.md operating-contract update date wherever that contract is included. Group selected records by canonical group order.
 3. Preserve each record's exact text and stable ID anchor. Detailed files include status, evidence/confidence, source IDs and actual last-supported date (or unknown).
 4. Complete START_HERE/agent exports contain the current AI.md contract plus all records. Replace supporting relative links with repository-absolute links so a copied file stands alone.
-5. Compact exports explicitly say they are partial. Keep custom-instructions.txt within the declared repository character budget; this is our budget, not an asserted platform limit.
+5. Compact exports explicitly say they are partial. Keep custom-instructions.txt within the declared repository character budget; this is our budget, not an asserted platform limit. Preserve AI.md's mandatory final FMEA summary and canonical pointer in compact imports, the core profile and adapter/setup entrypoints; retain existing silent-run contracts. This operating-contract summary is not a new canonical personalization record.
 6. Update README counts, manifest inventory/checksums, changelog and coverage/conflict/unknown notes when underlying evidence changes.
 
 The profile and its exports remain Markdown/JSON. Rust is used for the repository's executable validator, not to replace those data formats.

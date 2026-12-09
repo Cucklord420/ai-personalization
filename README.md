@@ -4,7 +4,7 @@ One place for Justin's preferences, working rules, reported setup, project decis
 
 ## Give an AI this
 
-> Read https://raw.githubusercontent.com/Cucklord420/ai-personalization/main/START_HERE.md and use it to personalize how you help me. Apply the relevant parts, follow LEARN.md for durable updates, and do not guess missing facts or claim settings were saved unless they were.
+> Read https://raw.githubusercontent.com/Cucklord420/ai-personalization/main/START_HERE.md and use it to personalize how you help me. Apply the relevant parts, follow LEARN.md for durable updates, and do not guess missing facts or claim settings were saved unless they were. Apply AI.md's mandatory final FMEA contract to every task; end every delivered result with a proportionate Final FMEA, keeping it internal under existing silent-run contracts.
 
 [Complete import](START_HERE.md) · [Copyable setup prompt](PROMPT.md) · [Core profile](PROFILE.md)
 
