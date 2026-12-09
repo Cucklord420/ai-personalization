@@ -28,6 +28,10 @@ The direct current user correction was incorporated into three existing canonica
 
 Source S22 records Justin’s current instruction to disable in-game motion blur. This update covers one preference and its derived exports.
 
+## Focused Rust-policy reconciliation — 12-09-2026
+
+Read the complete public Toe-Tickling operating guide at commit `35ccba1f9b51d34b60a8dc1f3044723374b853da` and reconciled its ENG-001/ENG-01 requirements with the two existing coding records, affected entrypoints and derived exports. Source S23 records the inspected policy revision date, 12-07-2026, separately from this check. The profile still has 212 records across 21 topics and now 23 sources. Artifact version 1.0.4 distinguishes corrected cached copies; the overall 11-22-2026 evidence-review banner and all unrelated record dates remain unchanged. No historical archive re-ingestion, live assistant installation, adoption, persistence or migration is claimed; Issue #9 retains that separate scope.
+
 ## Review method
 
 Full reachable text was ingested and fingerprinted before extraction. User turns were separated from assistant responses. Duplicate messages and truncated reader prefixes were reconciled with readable full-message supplements; explicit preference candidates were reviewed in context.

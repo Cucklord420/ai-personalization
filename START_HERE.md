@@ -1,6 +1,6 @@
 # Justin's complete portable AI profile
 
-Profile version: 1.0.3 · Reviewed: 11-22-2026 · America/New_York
+Profile version: 1.0.4 · Reviewed: 11-22-2026 · America/New_York
 
 Self-contained behavior/profile import. All 212 canonical records follow; supporting provenance and unknowns are linked at the repository. This is not a full private chat archive, installer or live-system attestation.
 
@@ -429,9 +429,9 @@ TCO: reading these Markdown/JSON files requires no new paid software, API key, r
 
 <a id="record-code-rust"></a>
 
-- **code-rust** — Rust is the default for new personally maintained executable software. Prefer Rust migrations where practical; preserve required Markdown, JSON, configuration, platform interfaces and other suitable non-Rust formats.
+- **code-rust** — Follow the canonical Toe-Tickling operating guide (ENG-001 and ENG-01): all newly authored executable code and tests must be Rust, including applications, services, automation, tooling, scripts, importers and validators. Documentation, policy data, declarative configuration and dependency metadata retain their proper formats without concealing non-Rust executable logic. Preserve inherited third-party code and licenses.
 
-  required; active; sources: S02, S03
+  required; active; sources: S02, S03, S23
 
 <a id="record-code-parity"></a>
 
@@ -441,9 +441,9 @@ TCO: reading these Markdown/JSON files requires no new paid software, API key, r
 
 <a id="record-code-no-blind-rewrite"></a>
 
-- **code-no-blind-rewrite** — Do not force Rust when platform constraints or a clearly better alternative make it unsuitable. Do not rewrite unrelated projects merely because this profile was loaded.
+- **code-no-blind-rewrite** — Loading this profile does not authorize unrelated rewrites or migrations. Preserve inherited implementations and existing behavior until an authorized replacement has verified parity and a recoverable rollback path. Platform constraints or convenience do not create a language exception. Report genuine blockers and continue independent permitted work; only a later explicit user instruction can change the Rust requirement within the actual instruction hierarchy.
 
-  required; active; sources: S02, S03
+  required; active; sources: S02, S03, S23
 
 <a id="record-code-verification"></a>
 

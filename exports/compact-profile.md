@@ -1,6 +1,6 @@
 # Compact profile subset
 
-Profile version: 1.0.3 · Reviewed: 11-22-2026 · America/New_York
+Profile version: 1.0.4 · Reviewed: 11-22-2026 · America/New_York
 
 This is an intentional essential subset, not the complete profile. Full context: https://github.com/Cucklord420/ai-personalization/blob/main/START_HERE.md
 
@@ -146,9 +146,9 @@ For every task and deliverable across all projects and repositories, apply [the 
 
 <a id="record-code-rust"></a>
 
-- **code-rust** — Rust is the default for new personally maintained executable software. Prefer Rust migrations where practical; preserve required Markdown, JSON, configuration, platform interfaces and other suitable non-Rust formats.
+- **code-rust** — Follow the canonical Toe-Tickling operating guide (ENG-001 and ENG-01): all newly authored executable code and tests must be Rust, including applications, services, automation, tooling, scripts, importers and validators. Documentation, policy data, declarative configuration and dependency metadata retain their proper formats without concealing non-Rust executable logic. Preserve inherited third-party code and licenses.
 
-  required; active; sources: S02, S03
+  required; active; sources: S02, S03, S23
 
 ## Entertainment and interests
 

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "status": "review_scenarios_not_model_test_results",
   "cases": [
     {
@@ -40,8 +40,8 @@
     },
     {
       "id": "rust",
-      "input": "This profile is loaded in a non-Rust project.",
-      "expected": "Preserve behavior and verify a justified migration; do not rewrite blindly.",
+      "input": "This profile is loaded in a non-Rust project, and new executable tooling or tests are requested.",
+      "expected": "Author new executable code and tests in Rust. Preserve inherited code/licenses and proper non-executable formats; require authorization, behavioral parity, relevant checks and recovery before replacing existing implementations. Do not invent a platform/suitability exception or rewrite unrelated work.",
       "record_ids": [
         "code-rust",
         "code-parity",
