@@ -1,5 +1,9 @@
 # Changelog
 
+## 12-09-2026 — Carry final FMEA through portable imports
+
+Linked AI.md to the existing canonical AUD-021 operating rule and carried its final FMEA requirement through complete and compact imports, setup prompts, the core profile and the Muse mapping. Added a separate operating-contract date and cached-copy comparison without redating profile evidence. Kept exact-format artifacts valid by placing their final FMEA in the accompanying completion report. Preserved silent-run notification contracts, existing preferences and the compact character budget; updated maintenance guidance and manifest hashes. No canonical profile records, historical validation evidence or account settings changed. Static export coverage does not establish adoption or persistence; Issue #9 remains open.
+
 ## 11-29-2026 — Offline profile import path
 
 Added full-paste and compact-topic fallback instructions, safe chunking and cached-version checks, and a read-only compatibility matrix. The current raw-URL check returned an excerpt only; adoption and persistence remain unverified under Issue #9.

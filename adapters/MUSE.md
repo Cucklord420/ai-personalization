@@ -1,5 +1,7 @@
 # Apply to an existing Muse workspace
 
+Read [AI.md](../AI.md) and preserve its mandatory final FMEA contract in the destination's actual instructions: every task and delivered result across all projects and repositories requires proportionate FMEA, with **Final FMEA** at the very end. Keep final FMEA internal under existing silent-run contracts and preserve their notification criteria. This carries canonical AUD-021 into the existing workspace; it does not create new jobs or notification authority.
+
 Read live files and use the supported editing/import mechanism. Preserve newer facts, the chosen name/avatar and local instructions. This guide does not claim Muse was updated.
 
 | Live file, if present | Profile content | Preserve |

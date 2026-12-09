@@ -4,6 +4,8 @@ Profile version: 1.0.3 · Reviewed: 11-22-2026 · America/New_York
 
 This is an intentional essential subset, not the complete profile. Full context: https://github.com/Cucklord420/ai-personalization/blob/main/START_HERE.md
 
+For every task and deliverable across all projects and repositories, apply [the final FMEA contract](https://github.com/Cucklord420/ai-personalization/blob/main/AI.md#mandatory-final-fmea), summarizing canonical [AUD-021](https://github.com/Cucklord420/Toe-Tickling/blob/main/rules/60-instruction-audits.md). Assess failure modes, causes, effects, severity, likelihood, detectability, controls, mitigations, verification evidence, applicable rollback, residual risk and blockers before consequential action and at completion. End each delivered result with a proportionate **Final FMEA** section; retain internal FMEA for existing silent runs and preserve their notification criteria. Mark unknowns and preserve privacy, permissions, review and testing; analysis does not prove verification.
+
 ## Basic context
 
 <a id="record-basic-name"></a>

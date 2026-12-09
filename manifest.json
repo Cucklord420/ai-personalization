@@ -24,8 +24,8 @@
     },
     {
       "path": "adapters/MUSE.md",
-      "bytes": 1671,
-      "sha256": "50f07e6c1753a133fc4e1f15781eca695e596e3d611d8f057b3f655a4beb6e3f"
+      "bytes": 2137,
+      "sha256": "0088c95094a6f714a8cde2b6bf69552cab5163de0999f0847a32ffef9adf28ec"
     },
     {
       "path": "AGENTS.md",
@@ -34,13 +34,13 @@
     },
     {
       "path": "AI.md",
-      "bytes": 4112,
-      "sha256": "6d7cbc5e460b96c6abc8ef33db5e9b9485859199841b2272ba37e47e430d1c1e"
+      "bytes": 5654,
+      "sha256": "170ad229d48566260ff357a4b31521c11d70ec2f243579a09a9d5195f628691f"
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 4896,
-      "sha256": "f95b172b465fc08f299caed6ce7444c48829b080ec530ebac52455ea7b37a768"
+      "bytes": 5685,
+      "sha256": "3dc8e7d9ba50df72f1b81d5ea3cb0dbf4fde1f99a58b7e91e827aaefb92eb3af"
     },
     {
       "path": "CLAUDE.md",
@@ -129,18 +129,18 @@
     },
     {
       "path": "exports/agent-instructions.md",
-      "bytes": 76712,
-      "sha256": "e71624fad795f73d427d9dc42261f7ed886e8ffa1063d36c364748010d6054ee"
+      "bytes": 78254,
+      "sha256": "64a2ec0bd3bcbd30f6b7b2abcceb121dd93d0b633cf20e2f6efa226524cb0356"
     },
     {
       "path": "exports/compact-profile.md",
-      "bytes": 8786,
-      "sha256": "217d7f2d10964a1e508fb76da2bc3388d648641a2bfcc2db2caf1bfa579e8b67"
+      "bytes": 9579,
+      "sha256": "a3f02db6ffb2516d552142f470403314b794eb1afd75820b79bfc693997a24e9"
     },
     {
       "path": "exports/custom-instructions.txt",
-      "bytes": 1457,
-      "sha256": "f54baa5eabb14ea8deb123187bfdf80e2077a027c147c5e02377f640a6838ced"
+      "bytes": 1498,
+      "sha256": "6ab13bd6ea7cd63164584d738a454d2e21f2f57e1530d727965c0fec57b2cfd1"
     },
     {
       "path": "GEMINI.md",
@@ -164,8 +164,8 @@
     },
     {
       "path": "MAINTAINING.md",
-      "bytes": 3081,
-      "sha256": "787d07f43e8e7e0cc20669dc4b32f19eb09b3628befe29dae588a3b06a547403"
+      "bytes": 3431,
+      "sha256": "875741477820de3ddeae863c712911e768a12fc2be515cc4c84361cd07efcb02"
     },
     {
       "path": "profile.json",
@@ -174,18 +174,18 @@
     },
     {
       "path": "PROFILE.md",
-      "bytes": 22699,
-      "sha256": "87df66d1f9f5e6742d35d438700ff8f43428ce7829dbd616e754c50ca418dd6f"
+      "bytes": 22889,
+      "sha256": "936ffba9af5c0a7e153fedc83a0ce170b81c8c1e62a32b8e8efc98250a972314"
     },
     {
       "path": "PROMPT.md",
-      "bytes": 2998,
-      "sha256": "f8b69da5ac2a3f85bd3780d9a436c3a469b2a6a70eb5dc2a38c6424d4e2e6577"
+      "bytes": 3470,
+      "sha256": "908ccc2dd0a3e97ac109f06ff6eba9e49c56ec9ba6306b28986acf539a0db930"
     },
     {
       "path": "README.md",
-      "bytes": 3121,
-      "sha256": "99c7a98eb203a81c0b4ac4394c4c5219461d74fd9393263dac7b1086c6d680bc"
+      "bytes": 3297,
+      "sha256": "25ac02e49450fa14b4298c6cea6a9b2cea5843e5e0cdc98cd83d12edebe0a794"
     },
     {
       "path": "render-spec.json",
@@ -204,8 +204,8 @@
     },
     {
       "path": "START_HERE.md",
-      "bytes": 76712,
-      "sha256": "e71624fad795f73d427d9dc42261f7ed886e8ffa1063d36c364748010d6054ee"
+      "bytes": 78254,
+      "sha256": "64a2ec0bd3bcbd30f6b7b2abcceb121dd93d0b633cf20e2f6efa226524cb0356"
     },
     {
       "path": "UNKNOWNS.md",
