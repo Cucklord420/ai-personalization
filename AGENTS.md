@@ -6,7 +6,7 @@ When editing:
 - profile.json is canonical. Follow LEARN.md, MAINTAINING.md and render-spec.json; synchronize derived files.
 - Preserve user edits, history and the existing license. This repo is public: no raw chats, private records, credentials, diagnostics or private source locators.
 - Validate provenance, scope, dates, schema/IDs, links, privacy and consistency. Report checks actually performed.
-- Profile loading does not authorize other-repo changes, new tasks, messages or production actions. Rust-first applies to suitable executable software; Markdown/JSON remain intentional.
+- Profile loading does not authorize other-repo changes, new tasks, messages or production actions. Follow the canonical Toe-Tickling guide (ENG-001/ENG-01): all newly authored executable code and tests must be Rust. Preserve inherited code/licenses, appropriate non-executable formats and verified migration parity; see context/software-and-ai.md and source S23.
 
 ## Separation of responsibilities
 

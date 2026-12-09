@@ -1,5 +1,9 @@
 # Changelog
 
+## 12-09-2026 — v1.0.4, reconcile mandatory Rust policy
+
+Corrected the existing `code-rust` and `code-no-blind-rewrite` records to reflect canonical Toe-Tickling ENG-001/ENG-01, preserving inherited code/licenses, proper non-executable formats, verified migration parity and authorization boundaries. Added public pinned source S23 and documented supersession of the earlier suitability exception. Synchronized affected record projections, agent and compact instructions, the existing Rust review scenario and manifest hashes. Incremented the artifact version for cached-copy detection while retaining the overall evidence-review date and the other 210 records unchanged. No executable code, dependency, workflow, native setting or deployment changed. Review scenarios remain scenarios, not model-test results; actual cross-assistant adoption remains open in Issue #9.
+
 ## 12-09-2026 — Carry final FMEA through portable imports
 
 Linked AI.md to the existing canonical AUD-021 operating rule and carried its final FMEA requirement through complete and compact imports, setup prompts, the core profile and the Muse mapping. Added a separate operating-contract date and cached-copy comparison without redating profile evidence. Kept exact-format artifacts valid by placing their final FMEA in the accompanying completion report. Preserved silent-run notification contracts, existing preferences and the compact character budget; updated maintenance guidance and manifest hashes. No canonical profile records, historical validation evidence or account settings changed. Static export coverage does not establish adoption or persistence; Issue #9 remains open.

@@ -1,6 +1,6 @@
 {
   "profile_id": "justin-portable-ai-profile",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "reviewed_on": "11-22-2026",
   "canonical": "profile.json",
   "entrypoint": "START_HERE.md",
@@ -29,8 +29,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 4232,
-      "sha256": "410fe1574a93cddfa5b410ba1925bd3409274e2e2a3698a16f45737135c910e1"
+      "bytes": 4410,
+      "sha256": "2aa8dc3e41ed93a331907d1bf598e4c138fb4c63539d2ec0efdb6821ef6fc77f"
     },
     {
       "path": "AI.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 5685,
-      "sha256": "3dc8e7d9ba50df72f1b81d5ea3cb0dbf4fde1f99a58b7e91e827aaefb92eb3af"
+      "bytes": 6557,
+      "sha256": "eea662258f24cb3dc9aec87a04e0e1098232b1e431cd8bf3c123d576acf12512"
     },
     {
       "path": "CLAUDE.md",
@@ -49,98 +49,98 @@
     },
     {
       "path": "CONFLICTS.md",
-      "bytes": 3138,
-      "sha256": "ae33bf20db13b04364e34b622bc905c1b6c3d2257101c66952af6d465304bde9"
+      "bytes": 3469,
+      "sha256": "ae71673e0f39a578414765cc65ce575bdcb4e0c9709af4c028afa4302d852d9b"
     },
     {
       "path": "context/documents-and-learning.md",
       "bytes": 3130,
-      "sha256": "da9f9781ab66ea02caa07faf1e07aadb8a6a1c08b565e3f8e2890241ff31d280"
+      "sha256": "9a0ea938a61182bfcc234ad2e53804148c8e9fea2a6524a506fff7a808370c79"
     },
     {
       "path": "context/finance.md",
       "bytes": 3219,
-      "sha256": "a597c4c72a4c3979941e69a26309e45cef942c6ad574d528e2a04dd3548e9ef6"
+      "sha256": "2faa1467b2172a2131604a0f1280f9a800c48c43358e38ee8a70d8cef8b56e77"
     },
     {
       "path": "context/food-and-entertainment.md",
       "bytes": 4203,
-      "sha256": "7c5e0f4ca890f1d24a6f20abb45b98b46d6105ce40653fdbf28249e6de528f85"
+      "sha256": "b343ff5e3aaa1e5e10aeb862d8c2d8f9606eea70c8252720b7d11e6815fb4a98"
     },
     {
       "path": "context/hardware.md",
       "bytes": 6923,
-      "sha256": "54731b0575c346563779b11b59e0f1fc5ceba6c1cd3cc3c1a0faf726d29e4937"
+      "sha256": "9b78c044a34e4d14368a974650dd95f6e8a7539cf63d982f62f48d320fe150ed"
     },
     {
       "path": "context/home-and-energy.md",
       "bytes": 2472,
-      "sha256": "8d109570b65e592144fb5980fb074ebee46b132d689fee31e8c03de3b41db358"
+      "sha256": "5ea4032fe49fc7b29986811f625c917f06d4b4ad731d1062111616f841776fbb"
     },
     {
       "path": "context/laptops.md",
       "bytes": 3216,
-      "sha256": "ad3ee42e96ab5bc6b6d5c0f2be9d1402831fd9996121d69451e98ae0c6380300"
+      "sha256": "eb54bf4d598789a29f1202360787120bda358602f7b45c99343ce33308c3a35e"
     },
     {
       "path": "context/mobile-and-media.md",
       "bytes": 1786,
-      "sha256": "9b6d5cacfe0f965234b871fc1927b8ab0e25e86fc5591b0653ecbaf6cdaa84dd"
+      "sha256": "e8d290223c0727c7245db5aba615dd5d48a83f3a69a3b057d6235f5600fd9f89"
     },
     {
       "path": "context/monitoring.md",
       "bytes": 4962,
-      "sha256": "f1382311e64164f4141790ad9886be9f75aa1073c72bf7ad353bb4f57b273485"
+      "sha256": "f55138abbeb7e348dc8dc188d1c1228b8b25d1f9ebabf2bbdbe0a1ed6e027ed5"
     },
     {
       "path": "context/projects.md",
       "bytes": 3402,
-      "sha256": "bfb2e376a40d0605d080a9d87c57ae3ef6273afaff003c91bb19e001da4205bb"
+      "sha256": "2d6a9c8152ff7bea5ee3258fa53ab7c1d74590cc7d99705edbf13900e2e443dd"
     },
     {
       "path": "context/software-and-ai.md",
-      "bytes": 3761,
-      "sha256": "4050b97b2121ca9f30bf3623692350efa747a04ad848e2bf1f3980cf209f4f8f"
+      "bytes": 4259,
+      "sha256": "fc09175b0e578b189830440f5394bd10bb13e2f2930dddff87322990ea8daacc"
     },
     {
       "path": "context/technology.md",
       "bytes": 12004,
-      "sha256": "f8176504dfd355ab7ebe81fcd44c59e42bc4f36b7266de7d6fdda0ceed4817be"
+      "sha256": "71416640c03467408d9fbca9835dd7e5e1f24942ddb672a658ae2b84a6baefbb"
     },
     {
       "path": "context/tools-and-resale.md",
       "bytes": 2367,
-      "sha256": "b6905c83946064c60101c7411f1be7b9d0c946655ee813c828cd4bb2eb0168a7"
+      "sha256": "caaecb0b588cfd385b69f2270befa502b3628b18428d4d5f0bc594f7c5c404a9"
     },
     {
       "path": "context/travel-and-fit.md",
       "bytes": 2673,
-      "sha256": "2303a4587e7d85680ab7158edf245eb122a58758794ec853d26ed649fee53f67"
+      "sha256": "790802bb6831c87ee34e8a968044b2a7035f9a5f36df7ecd860da667e303c0ed"
     },
     {
       "path": "context/vehicles.md",
       "bytes": 6609,
-      "sha256": "39a6922908a0348758ee72a103d6ffe0ef9227a5e52c805393d919584b580726"
+      "sha256": "f144c62623a9121375efdf89caea2edeb2f31d7eece9678ce317172d7ac6a255"
     },
     {
       "path": "COVERAGE.md",
-      "bytes": 4555,
-      "sha256": "ed05855af4a6a722bc9861b7dc729ffe2f130f49a21910c56d8121bedbae779b"
+      "bytes": 5317,
+      "sha256": "8dcaf8f0148846112c759da65d369a577fbe26cabff10f4183dd1fbb46bdd207"
     },
     {
       "path": "exports/agent-instructions.md",
-      "bytes": 78254,
-      "sha256": "64a2ec0bd3bcbd30f6b7b2abcceb121dd93d0b633cf20e2f6efa226524cb0356"
+      "bytes": 78765,
+      "sha256": "b4a0be0079f10365ba4f27b0aa8caa4fcf63a209d659dca8c4120102a256b36f"
     },
     {
       "path": "exports/compact-profile.md",
-      "bytes": 9579,
-      "sha256": "a3f02db6ffb2516d552142f470403314b794eb1afd75820b79bfc693997a24e9"
+      "bytes": 9790,
+      "sha256": "47552c8689b023a3a63a7da14f1141b9f8002b736ef6cdc79ba5c60bd412b900"
     },
     {
       "path": "exports/custom-instructions.txt",
-      "bytes": 1498,
-      "sha256": "6ab13bd6ea7cd63164584d738a454d2e21f2f57e1530d727965c0fec57b2cfd1"
+      "bytes": 1502,
+      "sha256": "f11dec0eb931d001fbd97e53440d33762aef7cb08f9eb1b1b2c2b48ed700032c"
     },
     {
       "path": "GEMINI.md",
@@ -169,13 +169,13 @@
     },
     {
       "path": "profile.json",
-      "bytes": 129395,
-      "sha256": "e730ca56c73288aa62591e99df14dff685c968759618db81f5ee88c9c1fb0108"
+      "bytes": 130777,
+      "sha256": "0f520366cb981dd8741fe8e32f8264d0462b8fa02bfafb23a6ae34372cbc16a6"
     },
     {
       "path": "PROFILE.md",
       "bytes": 22889,
-      "sha256": "936ffba9af5c0a7e153fedc83a0ce170b81c8c1e62a32b8e8efc98250a972314"
+      "sha256": "21d72ecf10b441de27103e9211c6b5e9b615cbf754a6662decaa413fe35568f4"
     },
     {
       "path": "PROMPT.md",
@@ -190,7 +190,7 @@
     {
       "path": "render-spec.json",
       "bytes": 4093,
-      "sha256": "71dda6faacb4ea17330b31aec6ef1694ba2dad9efe39010b2aaa515265faab4d"
+      "sha256": "4ffb2847f57e7739893dbe3571409866a16c0258e80215d9ee09d4b8f5453725"
     },
     {
       "path": "schema/profile.schema.json",
@@ -199,13 +199,13 @@
     },
     {
       "path": "SOURCES.md",
-      "bytes": 8209,
-      "sha256": "c3f651c10a646a7c1f8b43681f54382ec922d620ff412e4672f071cdea827fbc"
+      "bytes": 9268,
+      "sha256": "7ab320ee722bd950ab852d847c848a5fff58edbf227d64639141541ad48813fa"
     },
     {
       "path": "START_HERE.md",
-      "bytes": 78254,
-      "sha256": "64a2ec0bd3bcbd30f6b7b2abcceb121dd93d0b633cf20e2f6efa226524cb0356"
+      "bytes": 78765,
+      "sha256": "b4a0be0079f10365ba4f27b0aa8caa4fcf63a209d659dca8c4120102a256b36f"
     },
     {
       "path": "UNKNOWNS.md",
@@ -214,8 +214,8 @@
     },
     {
       "path": "validation/acceptance-cases.json",
-      "bytes": 10065,
-      "sha256": "6961e9f353ec2e6d56f0a88aa10d14e55688d5d34ffc4179cf2fba43251f4f74"
+      "bytes": 10342,
+      "sha256": "e8c3c3d9bfd3b14c9ad450db5362e4b22466cb90d74c863c62f7c3074dc63a7e"
     },
     {
       "path": "validation/Cargo.lock",
