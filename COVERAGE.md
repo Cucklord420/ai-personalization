@@ -32,6 +32,10 @@ Source S22 records Justin’s current instruction to disable in-game motion blur
 
 Read the complete public Toe-Tickling operating guide at commit `35ccba1f9b51d34b60a8dc1f3044723374b853da` and reconciled its ENG-001/ENG-01 requirements with the two existing coding records, affected entrypoints and derived exports. Source S23 records the inspected policy revision date, 12-07-2026, separately from this check. The profile still has 212 records across 21 topics and now 23 sources. Artifact version 1.0.4 distinguishes corrected cached copies; the overall 11-22-2026 evidence-review banner and all unrelated record dates remain unchanged. No historical archive re-ingestion, live assistant installation, adoption, persistence or migration is claimed; Issue #9 retains that separate scope.
 
+## Portable configuration preference — 12-25-2026
+
+Source S24 adds one direct user preference to the software development topic and its exports. The profile now has 213 records across 21 topics and 24 sources. The review date covers this focused update. The previous 212 records retain their evidence dates. This update does not establish adoption in other projects or assistants.
+
 ## Review method
 
 Full reachable text was ingested and fingerprinted before extraction. User turns were separated from assistant responses. Duplicate messages and truncated reader prefixes were reconciled with readable full-message supplements; explicit preference candidates were reviewed in context.

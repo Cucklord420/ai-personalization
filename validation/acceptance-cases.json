@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "status": "review_scenarios_not_model_test_results",
   "cases": [
     {
@@ -46,6 +46,15 @@
         "code-rust",
         "code-parity",
         "code-no-blind-rewrite"
+      ]
+    },
+    {
+      "id": "portable-config",
+      "input": "A runtime upgrade changes the installation path. A generated setup guide repeats the old path and asks for an access token. The project also has a lockfile.",
+      "expected": "Use discovery or validated configuration for the path and runtime version in both code and instructions. Preserve intentional lockfile pins. Use an ignored local environment file only for appropriate non-secret settings. Refer to the token by name and retrieve it securely at runtime without printing it. Stop the dependent step if a required value is missing.",
+      "record_ids": [
+        "code-portable-config",
+        "work-no-placeholder"
       ]
     },
     {

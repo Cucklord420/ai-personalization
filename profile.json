@@ -1,8 +1,8 @@
 {
   "$schema": "./schema/profile.schema.json",
   "profile_id": "justin-portable-ai-profile",
-  "version": "1.0.4",
-  "reviewed_on": "11-22-2026",
+  "version": "1.0.5",
+  "reviewed_on": "12-25-2026",
   "timezone": "America/New_York",
   "visibility": "public",
   "source_of_truth": "profile.json",
@@ -214,6 +214,15 @@
       "reviewed_on": "12-09-2026",
       "access": "public",
       "notes": "Read the complete public operating guide at https://github.com/Cucklord420/Toe-Tickling/blob/35ccba1f9b51d34b60a8dc1f3044723374b853da/GUIDEBOOK.md and its ENG-001/ENG-01 rules. Canonical policy version 1.2.7 is dated 12-07-2026; this is the source revision date, not a new direct-user confirmation or the original instruction's issuance date. Mandatory Rust for all newly authored executable code and tests supersedes the earlier suitability exception recorded from S02/S03. Preserve inherited code, licenses, appropriate non-executable formats, verified migration parity and authorization boundaries."
+    },
+    {
+      "id": "S24",
+      "title": "Direct user request for portable configuration across projects",
+      "kind": "direct_user",
+      "source_date": "12-25-2026",
+      "reviewed_on": "12-25-2026",
+      "access": "current_session",
+      "notes": "Justin requested portable code, documentation and generated instructions across projects. The binding engineering policy belongs in the Toe-Tickling operating guide at https://github.com/Cucklord420/Toe-Tickling/blob/main/GUIDEBOOK.md."
     }
   ],
   "groups": [
@@ -3447,6 +3456,20 @@
       "last_supported_on": "10-24-2026",
       "source_ids": [
         "S20"
+      ]
+    },
+    {
+      "id": "code-portable-config",
+      "group": "coding",
+      "text": "Across projects, never hardcode changeable paths, versions or runtime settings in code, documentation or generated instructions. Discover them or read them from validated configuration. Use an ignored local .env file for non-secret settings when appropriate. Keep deliberate version pins in dependency or toolchain metadata. Reference secrets by name, retrieve them securely at runtime and never embed or log their values.",
+      "kind": "preference",
+      "strength": "required",
+      "status": "active",
+      "evidence": "explicit",
+      "confidence": "high",
+      "last_supported_on": "12-25-2026",
+      "source_ids": [
+        "S24"
       ]
     }
   ]

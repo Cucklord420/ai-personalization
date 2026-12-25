@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "reviewed_on": "11-22-2026",
+  "version": "1.0.5",
+  "reviewed_on": "12-25-2026",
   "canonical": "profile.json",
   "compact_character_budget": 1500,
   "outputs": [
@@ -204,6 +204,7 @@
         "work-stop-scope",
         "work-memory",
         "code-rust",
+        "code-portable-config",
         "game-motion-blur"
       ]
     }

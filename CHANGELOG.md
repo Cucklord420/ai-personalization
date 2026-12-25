@@ -1,5 +1,9 @@
 # Changelog
 
+## 12-25-2026 — v1.0.5, portable configuration across projects
+
+Added `code-portable-config` from S24 to the coding topic and complete and compact imports. It covers changeable paths, versions, runtime settings and secret references in code and generated instructions. Added a review scenario for a runtime upgrade that changes the installation path while a lockfile still pins dependencies.
+
 ## 12-09-2026 — v1.0.4, reconcile mandatory Rust policy
 
 Corrected the existing `code-rust` and `code-no-blind-rewrite` records to reflect canonical Toe-Tickling ENG-001/ENG-01, preserving inherited code/licenses, proper non-executable formats, verified migration parity and authorization boundaries. Added public pinned source S23 and documented supersession of the earlier suitability exception. Synchronized affected record projections, agent and compact instructions, the existing Rust review scenario and manifest hashes. Incremented the artifact version for cached-copy detection while retaining the overall evidence-review date and the other 210 records unchanged. No executable code, dependency, workflow, native setting or deployment changed. Review scenarios remain scenarios, not model-test results; actual cross-assistant adoption remains open in Issue #9.

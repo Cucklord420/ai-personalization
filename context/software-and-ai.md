@@ -1,6 +1,6 @@
 # Software development
 
-Profile version: 1.0.4 · Reviewed: 11-22-2026 · America/New_York
+Profile version: 1.0.5 · Reviewed: 12-25-2026 · America/New_York
 
 Rendered from [../profile.json](../profile.json). Dates are evidence dates, not live verification. See [../SOURCES.md](../SOURCES.md) and [../UNKNOWNS.md](../UNKNOWNS.md).
 
@@ -65,4 +65,10 @@ Rendered from [../profile.json](../profile.json). Dates are evidence dates, not 
 - **code-guide-first** — Prefer practical complete setup instructions and verified behavior over undocumented claims. A source file, passing format check or CI definition does not prove a real deployment, migration or restore.
 
   required; active; documented/high; last supported: unknown; sources: S03, S11
+
+<a id="record-code-portable-config"></a>
+
+- **code-portable-config** — Across projects, never hardcode changeable paths, versions or runtime settings in code, documentation or generated instructions. Discover them or read them from validated configuration. Use an ignored local .env file for non-secret settings when appropriate. Keep deliberate version pins in dependency or toolchain metadata. Reference secrets by name, retrieve them securely at runtime and never embed or log their values.
+
+  required; active; explicit/high; last supported: 12-25-2026; sources: S24
 

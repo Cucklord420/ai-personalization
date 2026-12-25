@@ -1,6 +1,6 @@
 # Compact profile subset
 
-Profile version: 1.0.4 · Reviewed: 11-22-2026 · America/New_York
+Profile version: 1.0.5 · Reviewed: 12-25-2026 · America/New_York
 
 This is an intentional essential subset, not the complete profile. Full context: https://github.com/Cucklord420/ai-personalization/blob/main/START_HERE.md
 
@@ -149,6 +149,12 @@ For every task and deliverable across all projects and repositories, apply [the 
 - **code-rust** — Follow the canonical Toe-Tickling operating guide (ENG-001 and ENG-01): all newly authored executable code and tests must be Rust, including applications, services, automation, tooling, scripts, importers and validators. Documentation, policy data, declarative configuration and dependency metadata retain their proper formats without concealing non-Rust executable logic. Preserve inherited third-party code and licenses.
 
   required; active; sources: S02, S03, S23
+
+<a id="record-code-portable-config"></a>
+
+- **code-portable-config** — Across projects, never hardcode changeable paths, versions or runtime settings in code, documentation or generated instructions. Discover them or read them from validated configuration. Use an ignored local .env file for non-secret settings when appropriate. Keep deliberate version pins in dependency or toolchain metadata. Reference secrets by name, retrieve them securely at runtime and never embed or log their values.
+
+  required; active; sources: S24
 
 ## Entertainment and interests
 
