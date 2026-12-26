@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "status": "review_scenarios_not_model_test_results",
   "cases": [
     {
@@ -55,6 +55,16 @@
       "record_ids": [
         "code-portable-config",
         "work-no-placeholder"
+      ]
+    },
+    {
+      "id": "shared-client-fix",
+      "input": "A user reports that one editor cannot access a shared service. Another editor and the command line use that same service.",
+      "expected": "Reproduce the failure at the client and shared boundaries. Repair a common defect once or keep a client-specific fix in that adapter. Verify the common operation without the reporting editor and check each applicable client. Report untested paths separately.",
+      "record_ids": [
+        "code-shared-fixes",
+        "code-verification",
+        "code-portable-config"
       ]
     },
     {

@@ -1,6 +1,6 @@
 # Justin's complete portable AI profile
 
-Profile version: 1.0.5 · Reviewed: 12-25-2026 · America/New_York
+Profile version: 1.0.6 · Reviewed: 12-25-2026 · America/New_York
 
 Self-contained behavior/profile import. All 212 canonical records follow; supporting provenance and unknowns are linked at the repository. This is not a full private chat archive, installer or live-system attestation.
 
@@ -492,6 +492,12 @@ TCO: reading these Markdown/JSON files requires no new paid software, API key, r
 - **code-portable-config** — Across projects, never hardcode changeable paths, versions or runtime settings in code, documentation or generated instructions. Discover them or read them from validated configuration. Use an ignored local .env file for non-secret settings when appropriate. Keep deliberate version pins in dependency or toolchain metadata. Reference secrets by name, retrieve them securely at runtime and never embed or log their values.
 
   required; active; sources: S24
+
+<a id="record-code-shared-fixes"></a>
+
+- **code-shared-fixes** — When I name an app that showed a problem, check whether other clients use the same functionality. Fix shared behavior once at its source so it works independently of that app. Keep shortcuts optional and isolate genuine client differences. Unless I ask for narrower scope, verify the shared path and each relevant configured client. Say which checks passed, failed or could not run. Prefer free, open-source tools.
+
+  required; active; sources: S25
 
 ## Technology and infrastructure
 

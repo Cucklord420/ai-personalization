@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "reviewed_on": "12-25-2026",
   "canonical": "profile.json",
   "compact_character_budget": 1500,
@@ -205,6 +205,7 @@
         "work-memory",
         "code-rust",
         "code-portable-config",
+        "code-shared-fixes",
         "game-motion-blur"
       ]
     }

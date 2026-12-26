@@ -35,6 +35,7 @@ Reviewed: 12-25-2026, America/New_York. Source dates can be unknown; review is n
 | S22 | Direct user preference for motion blur off in games | direct_user | 11-22-2026 | current_session |
 | S23 | Canonical Toe-Tickling mandatory Rust operating rules | current_project_record | 12-07-2026 | public |
 | S24 | Direct user request for portable configuration across projects | direct_user | 12-25-2026 | current_session |
+| S25 | Direct user request for fixes that work across clients | direct_user | 12-25-2026 | current_session |
 
 **S01**: Explicit standing instructions and the request to populate this repository.
 
@@ -83,6 +84,8 @@ Reviewed: 12-25-2026, America/New_York. Source dates can be unknown; review is n
 **S23**: Checked on 12-09-2026 against the complete [Toe-Tickling operating guide](https://github.com/Cucklord420/Toe-Tickling/blob/35ccba1f9b51d34b60a8dc1f3044723374b853da/GUIDEBOOK.md), version 1.2.7 dated 12-07-2026. [ENG-001](https://github.com/Cucklord420/Toe-Tickling/blob/35ccba1f9b51d34b60a8dc1f3044723374b853da/rules/30-engineering.md) and [ENG-01](https://github.com/Cucklord420/Toe-Tickling/blob/35ccba1f9b51d34b60a8dc1f3044723374b853da/policy/rules.json) supersede the earlier optional/suitability wording from S02/S03 for newly authored executable code and tests. The source date identifies the inspected policy revision, not a new direct-user confirmation or the original instruction's issuance. Inherited code and licenses, proper non-executable formats, verified migration parity and authorization boundaries remain intact. This focused reconciliation does not reconfirm unrelated profile records or prove live assistant adoption.
 
 **S24** — On 12-25-2026 Justin asked for [portable configuration](context/software-and-ai.md#record-code-portable-config) across projects, including generated setup instructions. The [Toe-Tickling operating guide](https://github.com/Cucklord420/Toe-Tickling/blob/main/GUIDEBOOK.md) defines binding engineering policy.
+
+**S25** — On 12-25-2026 Justin requested [shared fixes](context/software-and-ai.md#record-code-shared-fixes) that work independently of the app reporting a problem. The [operating guide](https://github.com/Cucklord420/Toe-Tickling/blob/main/GUIDEBOOK.md) defines the engineering checks.
 
 ## Official adapter documentation
 

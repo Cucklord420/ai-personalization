@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/profile.schema.json",
   "profile_id": "justin-portable-ai-profile",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "reviewed_on": "12-25-2026",
   "timezone": "America/New_York",
   "visibility": "public",
@@ -223,6 +223,15 @@
       "reviewed_on": "12-25-2026",
       "access": "current_session",
       "notes": "Justin requested portable code, documentation and generated instructions across projects. The binding engineering policy belongs in the Toe-Tickling operating guide at https://github.com/Cucklord420/Toe-Tickling/blob/main/GUIDEBOOK.md."
+    },
+    {
+      "id": "S25",
+      "title": "Direct user request for fixes that work across clients",
+      "kind": "direct_user",
+      "source_date": "12-25-2026",
+      "reviewed_on": "12-25-2026",
+      "access": "current_session",
+      "notes": "Justin asked for a standing preference to fix shared behavior at its source and keep it usable without the app that surfaced the issue. The Toe-Tickling guide owns the engineering rule."
     }
   ],
   "groups": [
@@ -3470,6 +3479,20 @@
       "last_supported_on": "12-25-2026",
       "source_ids": [
         "S24"
+      ]
+    },
+    {
+      "id": "code-shared-fixes",
+      "group": "coding",
+      "text": "When I name an app that showed a problem, check whether other clients use the same functionality. Fix shared behavior once at its source so it works independently of that app. Keep shortcuts optional and isolate genuine client differences. Unless I ask for narrower scope, verify the shared path and each relevant configured client. Say which checks passed, failed or could not run. Prefer free, open-source tools.",
+      "kind": "preference",
+      "strength": "required",
+      "status": "active",
+      "evidence": "explicit",
+      "confidence": "high",
+      "last_supported_on": "12-25-2026",
+      "source_ids": [
+        "S25"
       ]
     }
   ]

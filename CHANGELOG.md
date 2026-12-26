@@ -1,5 +1,9 @@
 # Changelog
 
+## 12-25-2026 — v1.0.6, shared fixes across clients
+
+Added `code-shared-fixes` from S25 to the coding topic, full exports and compact instructions. Added a review case that separates a shared failure from a problem in one adapter. Existing records and the operating contract are unchanged.
+
 ## 12-25-2026 — v1.0.5, portable configuration across projects
 
 Added `code-portable-config` from S24 to the coding topic and complete and compact imports. It covers changeable paths, versions, runtime settings and secret references in code and generated instructions. Added a review scenario for a runtime upgrade that changes the installation path while a lockfile still pins dependencies.

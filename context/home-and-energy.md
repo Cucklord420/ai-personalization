@@ -1,6 +1,6 @@
 # Home, energy and resilience
 
-Profile version: 1.0.5 · Reviewed: 12-25-2026 · America/New_York
+Profile version: 1.0.6 · Reviewed: 12-25-2026 · America/New_York
 
 Rendered from [../profile.json](../profile.json). Dates are evidence dates, not live verification. See [../SOURCES.md](../SOURCES.md) and [../UNKNOWNS.md](../UNKNOWNS.md).
 
