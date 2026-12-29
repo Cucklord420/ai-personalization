@@ -1,5 +1,9 @@
 # Changelog
 
+## 12-29-2026 — v1.0.7, GPU use for local generation
+
+Added `ai-local-generation-gpu` from S26 to the software topic and full and compact exports. The new review case covers a local test that detects a GPU but schedules no generation work on it.
+
 ## 12-25-2026 — v1.0.6, shared fixes across clients
 
 Added `code-shared-fixes` from S25 to the coding topic, full exports and compact instructions. Added a review case that separates a shared failure from a problem in one adapter. Existing records and the operating contract are unchanged.

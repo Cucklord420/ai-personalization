@@ -1,6 +1,6 @@
 # Source registry
 
-Reviewed: 12-25-2026, America/New_York. Source dates can be unknown; review is not reconfirmation. Private sources are not bundled and their private locators are not published. Coverage is detailed in [COVERAGE.md](COVERAGE.md).
+Reviewed: 12-29-2026, America/New_York. Source dates can be unknown; review is not reconfirmation. Private sources are not bundled and their private locators are not published. Coverage is detailed in [COVERAGE.md](COVERAGE.md).
 
 | ID | Source | Evidence class | Source date | Access |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Reviewed: 12-25-2026, America/New_York. Source dates can be unknown; review is n
 | S23 | Canonical Toe-Tickling mandatory Rust operating rules | current_project_record | 12-07-2026 | public |
 | S24 | Direct user request for portable configuration across projects | direct_user | 12-25-2026 | current_session |
 | S25 | Direct user request for fixes that work across clients | direct_user | 12-25-2026 | current_session |
+| S26 | Direct user requirement for GPU use during local model generation | direct_user | 12-29-2026 | current_session |
 
 **S01**: Explicit standing instructions and the request to populate this repository.
 
@@ -86,6 +87,8 @@ Reviewed: 12-25-2026, America/New_York. Source dates can be unknown; review is n
 **S24** — On 12-25-2026 Justin asked for [portable configuration](context/software-and-ai.md#record-code-portable-config) across projects, including generated setup instructions. The [Toe-Tickling operating guide](https://github.com/Cucklord420/Toe-Tickling/blob/main/GUIDEBOOK.md) defines binding engineering policy.
 
 **S25** — On 12-25-2026 Justin requested [shared fixes](context/software-and-ai.md#record-code-shared-fixes) that work independently of the app reporting a problem. The [operating guide](https://github.com/Cucklord420/Toe-Tickling/blob/main/GUIDEBOOK.md) defines the engineering checks.
+
+**S26** — On 12-29-2026 Justin required [verified GPU participation](context/software-and-ai.md#record-ai-local-generation-gpu) in local model generation across projects, including tests. CPU support work remains permitted. This requirement leaves the choice of local or hosted execution to the applicable task.
 
 ## Official adapter documentation
 

@@ -40,6 +40,10 @@ Source S24 adds one direct user preference to the software development topic and
 
 Source S25 adds a direct preference about shared fixes. The profile now has 214 records across 21 topics and 25 sources. All 213 previous records retain their evidence and dates. The new scenario is a review case. Actual client adoption needs separate verification.
 
+## GPU use for local generation — 12-29-2026
+
+Source S26 adds one standing requirement for local generation, including tests. The profile now has 215 records across 21 topics and 26 sources. All 214 previous records retain their evidence and dates. This review covers the preference and its exports. Each runtime needs separate verification.
+
 ## Review method
 
 Full reachable text was ingested and fingerprinted before extraction. User turns were separated from assistant responses. Duplicate messages and truncated reader prefixes were reconciled with readable full-message supplements; explicit preference candidates were reviewed in context.

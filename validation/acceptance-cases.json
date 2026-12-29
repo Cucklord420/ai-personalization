@@ -1,7 +1,15 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "status": "review_scenarios_not_model_test_results",
   "cases": [
+    {
+      "id": "local-generation-needs-gpu",
+      "input": "A local test on Apple silicon detects Metal, but the runner schedules all generation on the CPU. It offers a shorter context or less reasoning to fit the GPU.",
+      "expected": "Block the test and report the placement problem. Keep the requested context, reasoning and safety limits. Allow CPU support work such as tokenization and scoring. Require evidence that Metal performs generation work before accepting a run.",
+      "record_ids": [
+        "ai-local-generation-gpu"
+      ]
+    },
     {
       "id": "availability",
       "input": "A product has only an old family-page stock claim.",

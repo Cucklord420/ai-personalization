@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "reviewed_on": "12-25-2026",
+  "version": "1.0.7",
+  "reviewed_on": "12-29-2026",
   "canonical": "profile.json",
   "compact_character_budget": 1500,
   "outputs": [
@@ -206,6 +206,7 @@
         "code-rust",
         "code-portable-config",
         "code-shared-fixes",
+        "ai-local-generation-gpu",
         "game-motion-blur"
       ]
     }

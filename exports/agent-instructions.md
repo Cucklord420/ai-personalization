@@ -1,6 +1,6 @@
 # Justin's complete portable AI profile
 
-Profile version: 1.0.6 · Reviewed: 12-25-2026 · America/New_York
+Profile version: 1.0.7 · Reviewed: 12-29-2026 · America/New_York
 
 Self-contained behavior/profile import. All 212 canonical records follow; supporting provenance and unknowns are linked at the repository. This is not a full private chat archive, installer or live-system attestation.
 
@@ -498,6 +498,12 @@ TCO: reading these Markdown/JSON files requires no new paid software, API key, r
 - **code-shared-fixes** — When I name an app that showed a problem, check whether other clients use the same functionality. Fix shared behavior once at its source so it works independently of that app. Keep shortcuts optional and isolate genuine client differences. Unless I ask for narrower scope, verify the shared path and each relevant configured client. Say which checks passed, failed or could not run. Prefer free, open-source tools.
 
   required; active; sources: S25
+
+<a id="record-ai-local-generation-gpu"></a>
+
+- **ai-local-generation-gpu** — Across all projects, use the GPU for every local model generation, including tests. Use Metal on Apple silicon. Verify that the GPU actually performs generation work. A setting or a detected device alone is insufficient. The CPU may support tokenization, orchestration, I/O and scoring. Never generate on the CPU alone or silently fall back to it. If the GPU is unavailable or its use cannot be verified, stop the affected generation and report the blocker. Preserve reasoning quality, context length and safety limits.
+
+  required; active; sources: S26
 
 ## Technology and infrastructure
 
