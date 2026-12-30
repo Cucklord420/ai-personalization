@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "reviewed_on": "12-29-2026",
   "canonical": "profile.json",
   "compact_character_budget": 1500,
@@ -207,6 +207,7 @@
         "code-portable-config",
         "code-shared-fixes",
         "ai-local-generation-gpu",
+        "ai-local-model-priorities",
         "game-motion-blur"
       ]
     }

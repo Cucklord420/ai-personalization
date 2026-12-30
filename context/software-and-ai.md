@@ -1,6 +1,6 @@
 # Software development
 
-Profile version: 1.0.8 · Reviewed: 12-29-2026 · America/New_York
+Profile version: 1.0.9 · Reviewed: 12-29-2026 · America/New_York
 
 Rendered from [../profile.json](../profile.json). Dates are evidence dates, not live verification. See [../SOURCES.md](../SOURCES.md) and [../UNKNOWNS.md](../UNKNOWNS.md).
 
@@ -83,4 +83,10 @@ Rendered from [../profile.json](../profile.json). Dates are evidence dates, not 
 - **ai-local-generation-gpu** — Across all projects, use the GPU for every local model generation, including tests. Use Metal on Apple silicon. Verify that the GPU actually performs generation work. A setting or a detected device alone is insufficient. The CPU may support tokenization, orchestration, I/O and scoring. Never generate on the CPU alone or silently fall back to it. If the GPU is unavailable or its use cannot be verified, stop the affected generation and report the blocker. Preserve reasoning quality, context length and safety limits.
 
   required; active; explicit/high; last supported: 12-29-2026; sources: S26
+
+<a id="record-ai-local-model-priorities"></a>
+
+- **ai-local-model-priorities** — For local AI, prioritize usable context first. Check how much the model actually remembers and whether the client summarizes or drops earlier messages. Next compare intelligence on real tasks and factual accuracy. Use the highest supported reasoning effort and check the answers. Rank speed last once the task is usable. Favor models that run on affordable existing hardware. A newer release alone does not prove an improvement.
+
+  required; active; explicit/high; last supported: 12-29-2026; sources: S28
 

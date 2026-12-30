@@ -1,8 +1,8 @@
 # Justin's complete portable AI profile
 
-Profile version: 1.0.8 · Reviewed: 12-29-2026 · America/New_York
+Profile version: 1.0.9 · Reviewed: 12-29-2026 · America/New_York
 
-Self-contained behavior/profile import. All 212 canonical records follow; supporting provenance and unknowns are linked at the repository. This is not a full private chat archive, installer or live-system attestation.
+This import includes every canonical record in the profile. The repository links to the sources and open questions. Importing this document does not install software or verify live settings.
 
 Canonical: https://github.com/Cucklord420/ai-personalization/blob/main/profile.json
 
@@ -504,6 +504,12 @@ TCO: reading these Markdown/JSON files requires no new paid software, API key, r
 - **ai-local-generation-gpu** — Across all projects, use the GPU for every local model generation, including tests. Use Metal on Apple silicon. Verify that the GPU actually performs generation work. A setting or a detected device alone is insufficient. The CPU may support tokenization, orchestration, I/O and scoring. Never generate on the CPU alone or silently fall back to it. If the GPU is unavailable or its use cannot be verified, stop the affected generation and report the blocker. Preserve reasoning quality, context length and safety limits.
 
   required; active; sources: S26
+
+<a id="record-ai-local-model-priorities"></a>
+
+- **ai-local-model-priorities** — For local AI, prioritize usable context first. Check how much the model actually remembers and whether the client summarizes or drops earlier messages. Next compare intelligence on real tasks and factual accuracy. Use the highest supported reasoning effort and check the answers. Rank speed last once the task is usable. Favor models that run on affordable existing hardware. A newer release alone does not prove an improvement.
+
+  required; active; sources: S28
 
 ## Technology and infrastructure
 

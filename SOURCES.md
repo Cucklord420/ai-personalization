@@ -38,6 +38,7 @@ Reviewed: 12-29-2026, America/New_York. Source dates can be unknown; review is n
 | S25 | Direct user request for fixes that work across clients | direct_user | 12-25-2026 | current_session |
 | S26 | Direct user requirement for GPU use during local model generation | direct_user | 12-29-2026 | current_session |
 | S27 | Direct user correction on when to show total cost of ownership | direct_user | 12-29-2026 | current_session |
+| S28 | Local model selection priorities | direct_user | 12-29-2026 | current_session |
 
 **S01**: Explicit standing instructions and the request to populate this repository.
 
@@ -92,6 +93,8 @@ Reviewed: 12-29-2026, America/New_York. Source dates can be unknown; review is n
 **S26** — On 12-29-2026 Justin required [verified GPU participation](context/software-and-ai.md#record-ai-local-generation-gpu) in local model generation across projects, including tests. CPU support work remains permitted. This requirement leaves the choice of local or hosted execution to the applicable task.
 
 **S27** — On 12-29-2026 Justin asked to see [total cost of ownership](PROFILE.md#record-buy-tco) only for options that cost money.
+
+**S28** — On 12-29-2026 the owner clarified [how to compare local models](context/software-and-ai.md#record-ai-local-model-priorities). Check usable context and answer quality before comparing speed.
 
 ## Official adapter documentation
 

@@ -48,6 +48,10 @@ Source S26 adds one standing requirement for local generation, including tests. 
 
 Source S27 updates `buy-tco` in place. The profile contains 215 records across 21 topics and 27 sources. The other 214 records retain their wording, evidence and dates. This review covers the preference and its exports. It does not establish adoption by other assistants.
 
+## Local model selection — 12-29-2026
+
+Source S28 adds one preference to the coding topic. The profile has 216 records across 21 topics and 28 sources. All earlier records keep their wording and support dates. Both full imports now refer to the complete set without repeating a record count. This review covers the preference and its exports. It does not establish local performance or client adoption.
+
 ## Review method
 
 Full reachable text was ingested and fingerprinted before extraction. User turns were separated from assistant responses. Duplicate messages and truncated reader prefixes were reconciled with readable full-message supplements; explicit preference candidates were reviewed in context.

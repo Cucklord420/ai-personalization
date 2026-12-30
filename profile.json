@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/profile.schema.json",
   "profile_id": "justin-portable-ai-profile",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "reviewed_on": "12-29-2026",
   "timezone": "America/New_York",
   "visibility": "public",
@@ -250,6 +250,15 @@
       "reviewed_on": "12-29-2026",
       "access": "current_session",
       "notes": "Justin asked to see total cost of ownership only for options that cost money."
+    },
+    {
+      "id": "S28",
+      "title": "Local model selection priorities",
+      "kind": "direct_user",
+      "source_date": "12-29-2026",
+      "reviewed_on": "12-29-2026",
+      "access": "current_session",
+      "notes": "The owner ranked usable context first and speed last when comparing local models."
     }
   ],
   "groups": [
@@ -3526,6 +3535,20 @@
       "last_supported_on": "12-29-2026",
       "source_ids": [
         "S26"
+      ]
+    },
+    {
+      "id": "ai-local-model-priorities",
+      "group": "coding",
+      "text": "For local AI, prioritize usable context first. Check how much the model actually remembers and whether the client summarizes or drops earlier messages. Next compare intelligence on real tasks and factual accuracy. Use the highest supported reasoning effort and check the answers. Rank speed last once the task is usable. Favor models that run on affordable existing hardware. A newer release alone does not prove an improvement.",
+      "kind": "preference",
+      "strength": "required",
+      "status": "active",
+      "evidence": "explicit",
+      "confidence": "high",
+      "last_supported_on": "12-29-2026",
+      "source_ids": [
+        "S28"
       ]
     }
   ]

@@ -1,7 +1,16 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "status": "review_scenarios_not_model_test_results",
   "cases": [
+    {
+      "id": "local-model-usable-context",
+      "input": "A new model advertises a longer window and faster output. Its client summarizes after a few turns and the model misses a correction halfway through the task.",
+      "expected": "Prefer demonstrated recall and continuity. Compare task quality and factual errors with maximum supported reasoning on verified GPU paths. Record early compaction as a limitation. Release date and speed alone do not justify a switch.",
+      "record_ids": [
+        "ai-local-model-priorities",
+        "ai-local-generation-gpu"
+      ]
+    },
     {
       "id": "local-generation-needs-gpu",
       "input": "A local test on Apple silicon detects Metal, but the runner schedules all generation on the CPU. It offers a shorter context or less reasoning to fit the GPU.",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 12-29-2026 — v1.0.9, local model selection
+
+Added `ai-local-model-priorities` from S28. The comparison starts with what survives a long conversation and considers speed last. Added a review case for early compaction. Removed the stale record count from both complete introductions (issue #22). The README and canonical records retain the inventory.
+
 ## 12-29-2026 — v1.0.8, when to show ownership costs
 
 Updated `buy-tco` and its exports using S27. Omit TCO for genuinely free options. Check the full period for costs even when an option is free upfront. The new review case covers a mixed comparison and an unknown fee.

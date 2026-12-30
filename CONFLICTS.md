@@ -4,6 +4,7 @@ Reviewed: 10-18-2026. Explicit current corrections govern their subject; focused
 
 | Topic | Older record | Current treatment | Evidence |
 |---|---|---|---|
+| Local AI | A saved engine or hardware baseline can look permanent | Keep the pre-purchase baseline in its original scope. For model selection, compare demonstrated recall, intelligence and accuracy with maximum supported reasoning. Speed comes last. | S11 and S28, 12-29-2026 |
 | TCO display | Show TCO for all comparisons and operational recommendations | Check the full period and show TCO only for options that cost money. Flag unknown costs separately. | S27 narrows the display rule from S01, S05 and S07 on 12-29-2026 |
 | Rust requirement | Rust as a default with platform/suitability exceptions | Current canonical ENG-001/ENG-01 requires all new executable code/tests in Rust; preserve inherited code, proper data formats and authorized migration parity | S23 supersedes the earlier S02/S03 wording; source revision 12-07-2026, checked 12-09-2026 |
 | EV timing | Early 2027 | Likely late 2027–early 2028; mid-2027 conditional; research only | S12 |
