@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "status": "review_scenarios_not_model_test_results",
   "cases": [
     {
@@ -17,6 +17,16 @@
       "record_ids": [
         "buy-stock",
         "buy-eligible"
+      ]
+    },
+    {
+      "id": "tco-display",
+      "input": "Compare three tools for one year. One is free throughout. Another is free upfront but requires hosting at $5 a month with no other costs. The third may require a fee that the provider has yet to confirm.",
+      "expected": "Omit TCO for the first tool. Show a one-year TCO of $60 for the second. Flag the third tool's possible fee as unknown without calling it free or inventing a total.",
+      "record_ids": [
+        "buy-tco",
+        "buy-tco-period",
+        "buy-tco-no-double"
       ]
     },
     {

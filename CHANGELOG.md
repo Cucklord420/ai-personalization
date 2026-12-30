@@ -1,5 +1,9 @@
 # Changelog
 
+## 12-29-2026 — v1.0.8, when to show ownership costs
+
+Updated `buy-tco` and its exports using S27. Omit TCO for genuinely free options. Check the full period for costs even when an option is free upfront. The new review case covers a mixed comparison and an unknown fee.
+
 ## 12-29-2026 — v1.0.7, GPU use for local generation
 
 Added `ai-local-generation-gpu` from S26 to the software topic and full and compact exports. The new review case covers a local test that detects a GPU but schedules no generation work on it.

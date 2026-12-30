@@ -1,6 +1,6 @@
 # EV leases and vehicle fit
 
-Profile version: 1.0.7 · Reviewed: 12-29-2026 · America/New_York
+Profile version: 1.0.8 · Reviewed: 12-29-2026 · America/New_York
 
 Rendered from [../profile.json](../profile.json). Dates are evidence dates, not live verification. See [../SOURCES.md](../SOURCES.md) and [../UNKNOWNS.md](../UNKNOWNS.md).
 

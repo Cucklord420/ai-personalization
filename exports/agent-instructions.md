@@ -1,6 +1,6 @@
 # Justin's complete portable AI profile
 
-Profile version: 1.0.7 · Reviewed: 12-29-2026 · America/New_York
+Profile version: 1.0.8 · Reviewed: 12-29-2026 · America/New_York
 
 Self-contained behavior/profile import. All 212 canonical records follow; supporting provenance and unknowns are linked at the repository. This is not a full private chat archive, installer or live-system attestation.
 
@@ -245,9 +245,9 @@ TCO: reading these Markdown/JSON files requires no new paid software, API key, r
 
 <a id="record-buy-tco"></a>
 
-- **buy-tco** — Show Total Cost of Ownership (TCO) for spending decisions, comparisons and operational recommendations. State the period and include tax, shipping, fees, required accessories, subscriptions, power, maintenance and any supported resale assumptions. Mark missing costs unknown.
+- **buy-tco** — For spending decisions, comparisons and operational recommendations, check each option for costs over the full period. Show Total Cost of Ownership (TCO) only for options that cost money, including those that are free upfront but have operating costs. Omit TCO for genuinely free options. When showing TCO, state the period and include applicable upfront costs, tax, shipping, fees, required accessories, subscriptions, power, maintenance and any supported resale assumptions. Flag unknown costs without assuming zero or inventing a total.
 
-  required; active; sources: S01, S05, S07
+  required; active; sources: S01, S05, S07, S27
 
 <a id="record-buy-tco-period"></a>
 

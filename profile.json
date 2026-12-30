@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/profile.schema.json",
   "profile_id": "justin-portable-ai-profile",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "reviewed_on": "12-29-2026",
   "timezone": "America/New_York",
   "visibility": "public",
@@ -241,6 +241,15 @@
       "reviewed_on": "12-29-2026",
       "access": "current_session",
       "notes": "Justin requires verified GPU use for local generation across projects, including tests. This requirement applies whenever generation runs locally."
+    },
+    {
+      "id": "S27",
+      "title": "Direct user correction on when to show total cost of ownership",
+      "kind": "direct_user",
+      "source_date": "12-29-2026",
+      "reviewed_on": "12-29-2026",
+      "access": "current_session",
+      "notes": "Justin asked to see total cost of ownership only for options that cost money."
     }
   ],
   "groups": [
@@ -742,17 +751,18 @@
     {
       "id": "buy-tco",
       "group": "buying",
-      "text": "Show Total Cost of Ownership (TCO) for spending decisions, comparisons and operational recommendations. State the period and include tax, shipping, fees, required accessories, subscriptions, power, maintenance and any supported resale assumptions. Mark missing costs unknown.",
+      "text": "For spending decisions, comparisons and operational recommendations, check each option for costs over the full period. Show Total Cost of Ownership (TCO) only for options that cost money, including those that are free upfront but have operating costs. Omit TCO for genuinely free options. When showing TCO, state the period and include applicable upfront costs, tax, shipping, fees, required accessories, subscriptions, power, maintenance and any supported resale assumptions. Flag unknown costs without assuming zero or inventing a total.",
       "kind": "preference",
       "strength": "required",
       "status": "active",
       "evidence": "explicit",
       "confidence": "high",
-      "last_supported_on": "10-18-2026",
+      "last_supported_on": "12-29-2026",
       "source_ids": [
         "S01",
         "S05",
-        "S07"
+        "S07",
+        "S27"
       ]
     },
     {

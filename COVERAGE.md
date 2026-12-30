@@ -44,6 +44,10 @@ Source S25 adds a direct preference about shared fixes. The profile now has 214 
 
 Source S26 adds one standing requirement for local generation, including tests. The profile now has 215 records across 21 topics and 26 sources. All 214 previous records retain their evidence and dates. This review covers the preference and its exports. Each runtime needs separate verification.
 
+## When to show ownership costs — 12-29-2026
+
+Source S27 updates `buy-tco` in place. The profile contains 215 records across 21 topics and 27 sources. The other 214 records retain their wording, evidence and dates. This review covers the preference and its exports. It does not establish adoption by other assistants.
+
 ## Review method
 
 Full reachable text was ingested and fingerprinted before extraction. User turns were separated from assistant responses. Duplicate messages and truncated reader prefixes were reconciled with readable full-message supplements; explicit preference candidates were reviewed in context.
